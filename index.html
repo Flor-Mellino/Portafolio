@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum Moderno</title>
+
+  <style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+    color: #333;
+  }
+
+  .container {
+    display: flex;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  }
+
+  .sidebar {
+    width: 30%;
+    background: #2c2c54;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box; /* Asegura que el padding no afecte el ancho total */
+  }
+
+  /* ESTILOS CORREGIDOS PARA LA FOTO DE PERFIL */
+  .perfil-img {
+    width: 150px;       /* Tamaño uniforme y visible */
+    height: 150px;      /* Alto igual al ancho para que sea un círculo perfecto */
+    border-radius: 50%; /* Hace la imagen circular */
+    object-fit: cover;  /* Recorta la imagen para que encaje sin deformarse */
+    object-position: center top; /* Centra la cara si es una foto de retrato */
+    border: 4px solid #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    display: block;     /* Necesario para centrar con margin */
+    margin: 0 auto 15px auto; /* Centra horizontalmente y da margen abajo */
+  }
+
+  .sidebar h2 {
+    margin: 10px 0 5px;
+    font-size: 1.5em;
+  }
+
+  .sidebar p {
+    margin: 0 0 20px 0;
+    opacity: 0.8;
+  }
+
+  .sidebar h3 {
+    margin-top: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+  }
+
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .sidebar li {
+    margin: 8px 0;
+  }
+
+  .contacto p {
+    margin: 8px 0;
+    word-wrap: break-word; /* Evita que el email largo rompa el diseño */
+  }
+
+  .contenido {
+    width: 70%;
+    padding: 30px;
+    box-sizing: border-box;
+  }
+
+  .contenido h2 {
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    color: #2c2c54;
+  }
+
+  .card {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-left: 5px solid transparent;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-left: 5px solid #2c2c54;
+  }
+
+  .card h3 {
+    margin-top: 0;
+    color: #333;
+  }
+
+  .card p {
+    margin: 5px 0 0;
+    color: #666;
+  }
+
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+      margin: 10px;
+    }
+
+    .sidebar, .contenido {
+      width: 100%;
+    }
+  }
+  </style>
+
+</head>
+<body>
+
+  <div class="container">
+    
+    <aside class="sidebar">
+      <img src="aei.jpg" alt="Foto de perfil" class="perfil-img">
+      <h2>FLORENCIA BAEZ</h2>
+      <p>Marketing / Desarrolladora</p>
+
+      <div class="contacto">
+        <h3>Contacto</h3>
+        <p>📧 FLORBAEZ1989@gmail.com</p>
+        <p>📱 09848917622</p>
+      </div>
+
+      <div class="habilidades">
+        <h3>Habilidades</h3>
+        <ul>
+          <li>PROGRAMACION</li>
+          <li>ESCRITORA</li>
+          <li>JavaScript</li>
+          <li>Diseño Gráfico</li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="contenido">
+      <section>
+        <h2>Perfil</h2>
+        <p>Soy una persona creativa, responsable y apasionada por el diseño y desarrollo web.</p>
+      </section>
+
+      <section>
+        <h2>Experiencia</h2>
+        <div class="card">
+          <h3>Empresa XYZ</h3>
+          <p>Diseñador (2023 - 2025)</p>
+        </div>
+
+        <div class="card">
+          <h3>Freelance</h3>
+          <p>Proyectos personales</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Educación</h2>
+        <div class="card">
+          <h3>Ingeniería en Sistemas</h3>
+          <p>Universidad Ejemplo (Graduado)</p>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
